@@ -4,11 +4,10 @@ area: EPFL
 course: MATH-203
 status: active
 date: 2026-12-21
-updated: 2026-12-21
-source: [_Attachments/MATH-203/Analyse_Avancée_Pour_Ingénieurs_----_(I_Analyse_vectorielle).pdf]
+updated: 2026-12-22
+source: [_Attachments/MATH-203/Analyse_Avancee_Pour_Ingenieurs_ed4.pdf]
 tags: [analyse-vectorielle, analyse-de-fourier]
 ---
-
 # MATH-203 — Analyse III
 
 > [!info] Scope
@@ -21,30 +20,111 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 | Examen | 14.01.2027 (MEXA : 11.01.2027) — 2 h, sans calculatrice, 1 A4 recto-verso + table Fourier |
 | Crédits | 4 (bloc 1) |
 | Criticité | 4 / 5 |
-| Sources | `_Attachments/MATH-203/Analyse_Avancée_Pour_Ingénieurs_----_(I_Analyse_vectorielle).pdf` |
+| Sources | `_Attachments/MATH-203/Analyse_Avancee_Pour_Ingenieurs_ed4.pdf` (Dacorogna & Tanteri, 4e éd., livre complet). Page du PDF = page du livre + 12. Partie I (analyse vectorielle) : ch. 1-8 |
 
 ## To Do
-- [ ] Plan
-- [ ] Vec 8
-- [ ] Vec 1
-- [ ] Vec 2
-- [ ] Vec 3
-- [ ] Vec 4
-- [ ] Vec 5
-- [ ] Vec 6
-- [ ] Vec 7
-- [ ] Four TBD
-- [ ] Mock Exams
 
-## Plan
-- Analyse Vectorielle
-- Analyse de Fourier
-- MEXA
+### Analyse vectorielle
 
-> [!tip] Formulaire
-> Faire le formulaire A4 recto-verso durant les révisions (Face A : Analyse vectorielle ; Face B : Fourier).
+#### 1 · [[01_Operateurs_Differentiels]]
+- [x] Résumé
+- [x] Ex 1.1
+- [x] Ex 1.2
+- [x] 🔴 Ex 1.3
+- [ ] *Ex 1.4*
 
-## AI Plan
+#### 2 · [[02_Integrales_Curvilignes]]
+- [x] Résumé
+- [ ] Ex 2.1
+- [ ] Ex 2.2
+- [ ] Ex 2.3
+- [ ] Ex 2.4
+- [ ] Ex 2.5
+
+#### 3 · [[03_Champs_Derivant_Potentiel]]
+- [x] Résumé
+- [ ] Ex 3.1
+- [ ] Ex 3.3
+- [ ] Ex 3.4
+- [ ] Ex 3.6
+- [ ] *Ex 3.2*
+- [ ] *Ex 3.7*
+
+#### 4 · [[04_Theoreme_De_Green]]
+- [x] Résumé
+- [ ] Ex 4.1
+- [ ] Ex 4.2
+- [ ] Ex 4.3
+- [ ] Ex 4.4
+- [ ] Ex 4.5
+- [ ] Ex 4.7
+- [ ] Ex 4.9
+
+#### 5 · [[05_Integrales_De_Surface]]
+- [x] Résumé
+- [ ] Ex 5.1
+- [ ] Ex 5.2
+- [ ] Ex 5.3
+- [ ] Ex 5.4
+- [ ] Ex 5.5
+- [ ] *Ex 5.6*
+
+#### 6 · [[06_Theoreme_De_La_Divergence]]
+- [x] Résumé
+- [ ] Ex 6.1
+- [ ] Ex 6.2
+- [ ] Ex 6.3
+- [ ] Ex 6.5
+- [ ] Ex 6.11
+- [ ] *Ex 6.12*
+
+#### 7 · [[07_Theoreme_De_Stokes]]
+- [x] Résumé
+- [ ] Ex 7.1
+- [ ] Ex 7.3
+- [ ] Ex 7.4
+- [ ] Ex 7.7
+- [ ] Ex 7.8
+
+#### 8 · [[08_Appendice_Topologie_Courbes_Surfaces]]
+- [x] Résumé
+- [x] Exm 8.5
+- [x] Exm 8.16
+- [ ] *Exm 8.18*
+- [ ] *Exm 8.25*
+
+### Analyse de Fourier
+- [ ] Résumés (à créer)
+- [ ] Exercices (à choisir)
+
+### MEXA — 11.01.2027
+- [ ] Contenu et format à préciser
+- [ ] Préparation
+
+### Examen — 14.01.2027
+- [ ] Formulaire A4 : face A (vectorielle)
+- [ ] Formulaire A4 : face B (Fourier)
+- [ ] Examens blancs chronométrés
+
+## Lectures
+
+## Summaries
+Analyse vectorielle (Dacorogna & Tanteri, partie I) :
+- [[01_Operateurs_Differentiels]] — grad, div, rot, Laplacien, identités
+- [[02_Integrales_Curvilignes]] — $\int_\Gamma f\,dl$, $\int_\Gamma F\cdot dl$, travail
+- [[03_Champs_Derivant_Potentiel]] — potentiels, rot = 0, simple connexité, EDO exactes
+- [[04_Theoreme_De_Green]] — Green, aire, identités de Green
+- [[05_Integrales_De_Surface]] — paramétrisations, aire, flux
+- [[06_Theoreme_De_La_Divergence]] — Gauss / Ostrogradski
+- [[07_Theoreme_De_Stokes]] — Stokes, orientation du bord
+- [[08_Appendice_Topologie_Courbes_Surfaces]] — topologie, courbes/surfaces régulières, jacobiens
+
+## Exercises
+
+## Exams
+---
+
+## Divers
 ### Format de l'examen
 - **Durée :** 2 heures, **sans calculatrice**
 - **Répartition :** ~70 % QCM (pas de Vrai/Faux) / ~30 % questions ouvertes
@@ -169,20 +249,3 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 2. **Chapitre 1 + Chapitre 4** (opérateurs, Green, identités).
     
 3. **Chapitres 5, 6 et 7 + Jacobiens (8.5)** (paramétrisations sphériques/cylindriques, normales, Stokes vs Gauss).
-
-## Lectures
-
-## Summaries
-Analyse vectorielle (Dacorogna & Tanteri, partie I) :
-- [[01_Operateurs_Differentiels]] — grad, div, rot, Laplacien, identités
-- [[02_Integrales_Curvilignes]] — $\int_\Gamma f\,dl$, $\int_\Gamma F\cdot dl$, travail
-- [[03_Champs_Derivant_Potentiel]] — potentiels, rot = 0, simple connexité, EDO exactes
-- [[04_Theoreme_De_Green]] — Green, aire, identités de Green
-- [[05_Integrales_De_Surface]] — paramétrisations, aire, flux
-- [[06_Theoreme_De_La_Divergence]] — Gauss / Ostrogradski
-- [[07_Theoreme_De_Stokes]] — Stokes, orientation du bord
-- [[08_Appendice_Topologie_Courbes_Surfaces]] — topologie, courbes/surfaces régulières, jacobiens
-
-## Exercises
-
-## Exams

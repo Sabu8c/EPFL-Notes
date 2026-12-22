@@ -4,9 +4,9 @@ area: EPFL
 course: MATH-203
 status: active
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 chapters: [1]
-source: ["Analyse_Avancée_Pour_Ingénieurs_----_(I_Analyse_vectorielle).pdf"]
+source: ["Analyse_Avancee_Pour_Ingenieurs_ed4.pdf"]
 tags: [gradient, divergence, rotationnel, laplacien, operateurs-differentiels, harmonique]
 ---
 

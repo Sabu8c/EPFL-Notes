@@ -4,7 +4,7 @@ area: EPFL
 course: PHYS-201
 status: active
 date: 2026-12-10
-updated: 2026-12-21
+updated: 2026-12-22
 source: []
 tags: [electromagnetisme]
 ---
@@ -23,18 +23,20 @@ tags: [electromagnetisme]
 | Criticité | 3 / 5 |
 
 ## To Do
-- [ ] Plan
-- [ ] Re Weeks 1-4 (Fluids)
-- [ ] Re Weeks 5-6 (Electrostatique)
-- [ ] Week 7
-- [ ] Week 8
-- [ ] Week 9
-- [ ] Week 10
-- [ ] Week 11
-- [ ] Week 12
-- [ ] Week 13
-- [ ] Week 14
-- [ ] Mock Exams
+
+### Électrostatique
+
+#### 1 · [[05-06_Electrostatique]]
+- [ ] Cours 5-6
+- [ ] Ex …
+
+### MEXA — 21.01.2027
+- [ ] Contenu et format à préciser
+- [ ] Préparation
+
+### Examen — 26.01.2027
+- [ ] Formulaire / aide-mémoire
+- [ ] Examens blancs chronométrés
 
 ## Lectures
 - [[05-06_Electrostatique]] — Électrostatique (cours 5 & 6)

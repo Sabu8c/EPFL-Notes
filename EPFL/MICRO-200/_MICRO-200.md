@@ -4,7 +4,7 @@ area: EPFL
 course: MICRO-200
 status: active
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 source: []
 tags: []
 ---
@@ -23,20 +23,20 @@ tags: []
 | Criticité | 5 / 5 |
 
 ## To Do
-- [ ] Plan
-- [ ] Re Weeks 1-3
-- [ ] Week 4
-- [ ] Week 5
-- [ ] Week 6
-- [ ] Week 7
-- [ ] Week 8
-- [ ] Week 9
-- [ ] Week 10
-- [ ] Week 11
-- [ ] Week 12
-- [ ] Week 13
-- [ ] Week 14
-- [ ] Mock Exams
+
+### Thème 1 (à définir)
+
+#### 1 · Chapitre (à définir)
+- [ ] Résumé
+- [ ] Ex …
+
+### MEXA — 16.01.2027
+- [ ] Contenu et format à préciser
+- [ ] Préparation
+
+### Examen — 20.01.2027
+- [ ] Formulaire / aide-mémoire
+- [ ] Examens blancs chronométrés
 
 ## Lectures
 

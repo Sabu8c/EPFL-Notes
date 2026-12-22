@@ -18,6 +18,21 @@ tags: []
 | Examen | |
 | Crédits | |
 
+## To Do
+
+### Thème 1
+
+#### 1 · Chapitre
+- [ ] Résumé
+- [ ] Ex …
+
+### MEXA — 
+- [ ] Préparation
+
+### Examen — 
+- [ ] Formulaire / aide-mémoire
+- [ ] Examens blancs chronométrés
+
 ## Lectures
 
 ## Summaries
