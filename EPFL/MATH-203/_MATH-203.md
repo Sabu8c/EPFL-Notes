@@ -20,7 +20,7 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 | Examen | 14.01.2027 (MEXA : 11.01.2027) — 2 h, sans calculatrice, 1 A4 recto-verso + table Fourier |
 | Crédits | 4 (bloc 1) |
 | Criticité | 4 / 5 |
-| Sources | `_Attachments/MATH-203/Analyse_Avancee_Pour_Ingenieurs_ed4.pdf` (Dacorogna & Tanteri, 4e éd., livre complet). Page du PDF = page du livre + 12. Partie I (analyse vectorielle) : ch. 1-8 |
+| Sources | `_Attachments/MATH-203/Analyse_Avancee_Pour_Ingenieurs_ed4.pdf` (Dacorogna & Tanteri, 4e éd., livre complet). Page du PDF = page du livre + 12. Partie I (analyse vectorielle) : ch. 1-8 → notes 01-08. Partie III (analyse de Fourier) : ch. 14-18 (pp. 211-324) → notes 09-13 |
 
 ## To Do
 
@@ -34,7 +34,7 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 - [ ] *Ex 1.4*
 
 #### 2 · [[02_Integrales_Curvilignes]]
-- [x] Résumé
+- [ ] Résumé
 - [ ] Ex 2.1
 - [ ] Ex 2.2
 - [ ] Ex 2.3
@@ -42,7 +42,7 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 - [ ] Ex 2.5
 
 #### 3 · [[03_Champs_Derivant_Potentiel]]
-- [x] Résumé
+- [ ] Résumé
 - [ ] Ex 3.1
 - [ ] Ex 3.3
 - [ ] Ex 3.4
@@ -51,7 +51,7 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 - [ ] *Ex 3.7*
 
 #### 4 · [[04_Theoreme_De_Green]]
-- [x] Résumé
+- [ ] Résumé
 - [ ] Ex 4.1
 - [ ] Ex 4.2
 - [ ] Ex 4.3
@@ -61,7 +61,7 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 - [ ] Ex 4.9
 
 #### 5 · [[05_Integrales_De_Surface]]
-- [x] Résumé
+- [ ] Résumé
 - [ ] Ex 5.1
 - [ ] Ex 5.2
 - [ ] Ex 5.3
@@ -70,7 +70,7 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 - [ ] *Ex 5.6*
 
 #### 6 · [[06_Theoreme_De_La_Divergence]]
-- [x] Résumé
+- [ ] Résumé
 - [ ] Ex 6.1
 - [ ] Ex 6.2
 - [ ] Ex 6.3
@@ -79,7 +79,7 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 - [ ] *Ex 6.12*
 
 #### 7 · [[07_Theoreme_De_Stokes]]
-- [x] Résumé
+- [ ] Résumé
 - [ ] Ex 7.1
 - [ ] Ex 7.3
 - [ ] Ex 7.4
@@ -94,8 +94,76 @@ tags: [analyse-vectorielle, analyse-de-fourier]
 - [ ] *Exm 8.25*
 
 ### Analyse de Fourier
-- [ ] Résumés (à créer)
-- [ ] Exercices (à choisir)
+
+#### 9 · [[09_Series_De_Fourier]] (ch. 14)
+- [ ] Résumé
+- [ ] Ex 14.1
+- [ ] Ex 14.2
+- [ ] Ex 14.3
+- [ ] Ex 14.4
+- [ ] Ex 14.5
+- [ ] Ex 14.6
+- [ ] Ex 14.7
+- [ ] Ex 14.8
+- [ ] Ex 14.9
+- [ ] Ex 14.10
+- [ ] Ex 14.11
+- [ ] Ex 14.12
+- [ ] *Ex 14.13*
+- [ ] *Ex 14.14*
+
+#### 10 · [[10_Transformees_De_Fourier]] (ch. 15)
+- [ ] Résumé
+- [ ] Ex 15.1
+- [ ] Ex 15.2
+- [ ] *Ex 15.6*
+- [ ] *Ex 15.9*
+
+#### 11 · [[11_Transformees_De_Laplace]] (ch. 16)
+- [ ] Résumé
+- [ ] Ex 16.1
+- [ ] Ex 16.2
+- [ ] Ex 16.3
+- [ ] Ex 16.4
+- [ ] Ex 16.5
+- [ ] *Ex 16.10*
+- [ ] *Ex 16.11*
+- [ ] *Ex 16.13*
+
+#### 12 · [[12_Applications_EDO]] (ch. 17)
+- [ ] Résumé
+- [ ] Ex 17.1
+- [ ] Ex 17.2
+- [ ] Ex 17.3
+- [ ] Ex 17.4
+- [ ] Ex 17.5
+- [ ] Ex 17.6
+- [ ] Ex 17.7
+- [ ] Ex 17.8
+- [ ] Ex 17.9
+- [ ] Ex 17.10
+- [ ] Ex 17.11
+- [ ] *Ex 17.12*
+
+#### 13 · [[13_Applications_EDP]] (ch. 18)
+- [ ] Résumé
+- [ ] Ex 18.1
+- [ ] Ex 18.2
+- [ ] Ex 18.3
+- [ ] Ex 18.4
+- [ ] Ex 18.5
+- [ ] Ex 18.6
+- [ ] Ex 18.7
+- [ ] Ex 18.8
+- [ ] Ex 18.9
+- [ ] Ex 18.10
+- [ ] Ex 18.11
+- [ ] Ex 18.12
+- [ ] Ex 18.13
+- [ ] Ex 18.14
+- [ ] Ex 18.15
+- [ ] Ex 18.16
+- [ ] Ex 18.17
 
 ### MEXA — 11.01.2027
 - [ ] Contenu et format à préciser
@@ -118,6 +186,13 @@ Analyse vectorielle (Dacorogna & Tanteri, partie I) :
 - [[06_Theoreme_De_La_Divergence]] — Gauss / Ostrogradski
 - [[07_Theoreme_De_Stokes]] — Stokes, orientation du bord
 - [[08_Appendice_Topologie_Courbes_Surfaces]] — topologie, courbes/surfaces régulières, jacobiens
+
+Analyse de Fourier (Dacorogna & Tanteri, partie III, ch. 14-18) :
+- [[09_Series_De_Fourier]] — coefficients, Dirichlet, parité, dérivation/intégration terme à terme, Parseval, séries cos/sin (ch. 14)
+- [[10_Transformees_De_Fourier]] — définition, propriétés, convolution, Plancherel, inversion, table (ch. 15)
+- [[11_Transformees_De_Laplace]] — définition, propriétés, inversion (résidus), table (ch. 16)
+- [[12_Applications_EDO]] — Cauchy, Sturm-Liouville, EDO périodiques et à retard (ch. 17)
+- [[13_Applications_EDP]] — chaleur, ondes, Laplace (rectangle/disque/simplement connexe) (ch. 18)
 
 ## Exercises
 

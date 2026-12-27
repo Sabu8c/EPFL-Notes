@@ -31,9 +31,9 @@ tags: [examens, planning]
 
 | Date  | Week | Day | Morning      | Afternoon | B   | Comments               |
 | ----- | ---- | --- | ------------ | --------- | --- | ---------------------- |
-| 21.12 | 1    | MON | ANA          | CDM       | 2   | ANA Plan + 1 (Partial) |
-| 22.12 | 1    | TUE | PHYS         | MSE       |     |                        |
-| 23.12 | 1    | WED | ANA          | CDM       |     |                        |
+| 21.12 | 1    | MON | ANA          | ANA       | 2   | ANA Plan + 1 (Partial) |
+| 22.12 | 1    | TUE | ANA          | ANA       | 3   | ANA 1 + 8 + Ex         |
+| 23.12 | 1    | WED | ANA          | CDM       | -   |                        |
 | 27.12 | 1    | SUN | PHYS         | MSE       |     |                        |
 | 28.12 | 2    | MON | ANA          | CDM       |     |                        |
 | 29.12 | 2    | TUE | PHYS         | MSE       |     |                        |
