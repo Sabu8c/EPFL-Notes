@@ -5,9 +5,21 @@ course: MICRO-200
 status: active
 date: 2026-12-23
 updated: 2026-12-23
-lectures: [1]
-source: ["Semaine1a Rappel- statique -diag_forces2026_afterclass.pdf", "Solutions CdM1 Serie 1a.pdf", "Quiz CdM Parties 1_2.pdf", "Examen DBriand CdM I 2022 Solutions.pdf", "Examen DBriand CdM I 2023 Solutions.pdf", "Examen DBriand CdM I 2024 Solutions.pdf"]
-tags: [statique, diagramme-des-forces, liaisons, moments, equilibre]
+lectures:
+  - 1
+source:
+  - Semaine1a Rappel- statique -diag_forces2026_afterclass.pdf
+  - Solutions CdM1 Serie 1a.pdf
+  - Quiz CdM Parties 1_2.pdf
+  - Examen DBriand CdM I 2022 Solutions.pdf
+  - Examen DBriand CdM I 2023 Solutions.pdf
+  - Examen DBriand CdM I 2024 Solutions.pdf
+tags:
+  - statique
+  - diagramme-des-forces
+  - liaisons
+  - moments
+  - equilibre
 ---
 # 01 — Statique et diagrammes des forces
 

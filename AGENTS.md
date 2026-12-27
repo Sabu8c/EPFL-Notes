@@ -55,9 +55,9 @@ Extra fields are allowed when useful (e.g. `lectures: [5, 6]`).
 - Math: `$inline$` and `$$block$$`. Specs and comparisons go in tables. Code goes in fenced blocks with a language.
 - Use wikilinks by name (`[[05-06_Electrostatique]]`), never by path. Link key concepts.
 - Be dense and precise; no filler, no restating the prompt.
-- Every new note gets a link from its folder's `_Index` note.
+- Every new note gets a link from its course or project index (`_<CODE>.md` / `_<Project>.md`).
 
-## Exam-prep workflow for an EPFL course (reference: `EPFL/EE-110/`)
+## Exam-prep workflow for an EPFL course (reference: `_Archive/EPFL/EE-110/`)
 
 When asked to turn a course's material (usually PDFs in `~/Downloads`) into full exam-revision notes:
 
@@ -73,19 +73,33 @@ When asked to turn a course's material (usually PDFs in `~/Downloads`) into full
 7. **Course index** `_<CODE>.md`: info table (prof, schedule, exam, grading, tools, sources), then links to every note grouped under Summaries, Exercises and Exams, plus the exclusions.
 8. **Verify:** every `[[link]]` resolves, filenames are unique vault-wide, and frontmatter is complete.
 
+## Exercise notation in To Do lists
+
+Applies to every course index `_<CODE>.md` and to the exercise tables in summaries.
+
+| Mark | Meaning | Who sets it |
+|---|---|---|
+| 🔴 | Exercise Sacha **failed** and must redo | Sacha only. Agents never add, move or remove it, and never use it for priority or exam relevance |
+| *italics* (`*Ex 3.2*`) | Optional, not mandatory: do at the end | Agents, when the course or series marks it optional |
+| ⭐ | Suggested first priority (exam-type) | Agents, sparingly (a short list, or it stops helping) |
+
+- Keep existing checkboxes and marks when editing an index.
+
 ## Commands
 
 - **`Sort`** (e.g. `@AGENTS.md Sort`): sort `_Inbox/` (leave `_Inbox.md` in place):
   1. Move images, PDFs and binaries to `_Attachments/` (or `_Attachments/<CODE>/` for course material) and keep embeds working.
   2. Route each note to its target folder (`EPFL/<CODE>/`, `ERT/<Subsystem>/<Project>/`, `Private/<Project>/`), creating missing course/project folders and `_<CODE>.md` / `_<Project>.md` indexes from `_Templates/` when needed. Leave genuinely ambiguous items in `_Inbox/` and ask.
-  3. Enforce naming, unique filenames, required frontmatter (`updated:` set to today), single `# H1`, `> [!info]` callout, `[[name]]` wikilinks (never paths), and add a link from the folder's `_Index` note.
+  3. Enforce naming, unique filenames, required frontmatter (`updated:` set to today), single `# H1`, `> [!info]` callout, `[[name]]` wikilinks (never paths), and add a link from the course or project index (`_<CODE>.md` / `_<Project>.md`).
   4. Never delete notes; archive finished or superseded items per Lifecycle.
   5. Summarize every move/edit concisely and ask about anything ambiguous.
+
+- **Course guides:** before any summary work on a course, read `EPFL/<CODE>/_Guide_Summaries_<CODE>.md` if it exists. It holds the exam facts, exclusions, sources, note structure and method, and overrides the generic steps below (including "one note per chapter" and the `pdftotext` route). The existing notes in `Summaries/` are the structure to match. "Do the summaries of <part> of <CODE> like the first part" is then a complete request.
 
 - **`Summary <CODE> <source files...> [chapters/scope]`** (e.g. `@AGENTS.md Summary MATH-203 _Attachments/MATH-203/Book.pdf ch 1-8`): turn the given sources into learning summaries, one note per chapter, for exam study. Don't ask questions; pick sensible defaults and report them at the end.
   1. **Inventory:** `pdfinfo`, then `pdftotext` (drop the repeated copyright and header lines) into the scratchpad. Find the chapter page ranges and split the text into one `chN.txt` file per chapter. If pages are image-only, render them (`pdftoppm -r 75`, `montage -tile 2x2`) instead. Copy any source not yet in `_Attachments/<CODE>/` there.
   2. **Spec once:** write one `SPEC.md` in the scratchpad with the exact filenames (`Summaries/NN_Titre.md`, so cross-links can be written before the notes exist), the frontmatter (`type: summary`, `chapters: [N]`, `source:`), the language (the course's language, English terms in parentheses), and the sections: Intuition (`[!tip]`), Définitions & formules (precise hypotheses, cite the book's numbering, use tables), Méthode (step-by-step recipes), Exemples (3-6 fully worked `[!example]`s from the book's examples and solutions; no exercise lists), Réflexes QCM, a closing `[!warning]` Pièges, and Liens.
-  3. **Delegate the writing:** run parallel `sonnet` subagents, about 2 chapters each, all pointed at `SPEC.md`. Keep the deep work for yourself.
+  3. **Write the notes:** write one or two chapters yourself. For more, run parallel `sonnet` subagents, about 2 chapters each, all pointed at `SPEC.md`, and keep the deep work for yourself.
   4. **Review:** check every formula, sign and orientation convention against the PDF (re-derive anything a subagent flagged as uncertain), check that frontmatter is complete and that `[[links]]` resolve, and fix anything wrong directly in the notes.
   5. **Index:** link every note under `## Summaries` in `_<CODE>.md`.
 

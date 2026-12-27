@@ -24,7 +24,13 @@ tags: [formulaire, examen]
 **Barre** : $\delta=\dfrac{NL}{EA}+\alpha\Delta T L=\int\left(\dfrac{N}{EA}+\alpha\Delta T\right)dx$ ; $k=EA/L$ ; série $1/k=\sum1/k_i$ ; parallèle $k=\sum k_i$
 Bloquée : $\sigma=-E\alpha\Delta T$. Jeu $d$ : $R=(\sum\alpha_iL_i\Delta T-d)/\sum f_i$, $f=L/EA$
 $\int\dfrac{dx}{(a+bx)^2}=\dfrac{-1}{b(a+bx)}$
+ donc B descend).
 
+Frottement : sens imposé
+𝐹𝑓𝑟 =𝜇𝑁 avec 𝜇 >0 : la relation fixe le signe, donc le frottement doit être dessiné dans son sens physique, contre le mouvement (ou le mouvement éventuel).
+
+
+￼￼￼Liaisons élastiques (S1, p. 31-32)
 **Hooke 3D** : $\varepsilon_x=\frac1E[\sigma_x-\nu(\sigma_y+\sigma_z)]$ (+ permutations), $\gamma=\tau/G$, $G=\dfrac{E}{2(1+\nu)}$
 $\sigma_x=\dfrac{E}{(1+\nu)(1-2\nu)}[(1-\nu)\varepsilon_x+\nu(\varepsilon_y+\varepsilon_z)]$
 $\Delta V/V=\sum\varepsilon=\dfrac{1-2\nu}{E}\sum\sigma$ ; $\gamma_{xy}=\partial_yu+\partial_xv=2\varepsilon_{xy}$
